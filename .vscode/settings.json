@@ -1,0 +1,4 @@
+{
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "vue.server.path": "node_modules/@vue/language-server"
+}
